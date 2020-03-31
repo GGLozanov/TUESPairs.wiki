@@ -28,12 +28,27 @@ Configurations for running the app on a developer machine.
 ## Mobile
 The mobile version of the project can be run in Debug mode and built for an apk. The command `flutter run` can be used to build the app in either of these modes. Developers can choose either emulators or live devices for testing purposes. For deployment of the app in the Google Play Store or other fields, go to https://flutter.dev/docs/deployment/android.
 ## React
-The WEB version of the project can be installed with `npm install` and initialised with `npm init react-app TUESPairs`. Finally, the project can be run with `npm run`. Go to https://create-react-app.dev/docs/getting-started/ for more resources on running the React app, with guides dependent on your OS of choice.
+The WEB version of the project can be installed with the terminal at location TUESPairs/Web/tues_pairs:
+### Linux
+* `sudo apt-get update`
+* `sudo apt-get install nodejs`
+* `sudo apt-get install npm`
+* `npm install`
+* `npm start`
+### Mac OS
+* `brew install node`
+* `npm install`
+* `npm start`
+### Windows
+* Download and install Node JS at https://nodejs.org/en/download/
+* `npm install`
+* `npm start`
 # Configuration files
 Necessary files for project-side configuration.
 ## pubspec.yaml
 This is the main configuration file for the Flutter project. The most important aspect are the dependencies (whether they be font or plugin) and should be adjusted in the file accordingly without major alteration. The entire file can be found at https://pastebin.com/FeQZ5qMg
 ## package.json
+This is the main configuration file for the React project. It is used to store the metadata associated with the project as well as to store the list of dependency packages. The entire file can be found at https://pastebin.com/fgwm6LTe
 # Applicable Documentation
 The applicable documentation can be found at the GitHub repository's readme or at https://docs.google.com/document/d/17ipDlnhfJqiB2ryWsedkGZfGfbFX7cZgQfFVzhCtTiI/edit?usp=sharing
 # Useful Links
