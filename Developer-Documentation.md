@@ -46,9 +46,9 @@ The WEB version of the project can be installed with the terminal at location TU
 # Configuration files
 Necessary files for project-side configuration.
 ## pubspec.yaml
-This is the main configuration file for the Flutter project. The most important aspect are the dependencies (whether they be font or plugin) and should be adjusted in the file accordingly without major alteration. The entire file can be found at https://pastebin.com/FeQZ5qMg
+This is the main configuration file for the Flutter project. The most important aspect are the dependencies (whether they be font or plugin) and should be adjusted in the file accordingly without major alteration. The latest file, in its entirety, can be found at https://github.com/katapultman/TUESPairs/blob/master/Mobile/tues_pairs/pubspec.yaml
 ## package.json
-This is the main configuration file for the React project. It is used to store the metadata associated with the project as well as to store the list of dependency packages. The entire file can be found at https://pastebin.com/fgwm6LTe
+This is the main configuration file for the React project. It is used to store the metadata associated with the project as well as to store the list of dependency packages. The latest file, in its entirety, can be found at https://github.com/katapultman/TUESPairs/blob/master/Web/tues_pairs/package.json
 # Applicable Documentation
 The applicable documentation can be found at the GitHub repository's readme or at https://docs.google.com/document/d/17ipDlnhfJqiB2ryWsedkGZfGfbFX7cZgQfFVzhCtTiI/edit?usp=sharing
 # Useful Links
