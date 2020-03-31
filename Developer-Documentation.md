@@ -26,7 +26,9 @@ The codebase for the project is located in a public GitHub repository at https:/
 # Running the App
 Configurations for running the app on a developer machine.
 ## Mobile
-The mobile version of the project can be run in Debug mode and built for an apk. The command `flutter run` can be used to build the app in either of these modes. Developers can choose either emulators or live devices for testing purposes. For deployment of the app in the Google Play Store or other fields, go to https://flutter.dev/docs/deployment/android.
+The mobile version of the project can be run in Debug mode and/or built for an app. 
+* After cloning the repo at a custom directory TUESPairs/Mobile/tues_pairs, the command `flutter run` can be used to build the app in either of these modes. This command can be run in both the Linux shell, the MacOS terminal, and the universal flutter console. The project can also be built in Debug mode by default in the Android Studio manual testing environment.
+* Developers can choose either emulators or live devices for testing purposes. For deployment of the app in the Google Play Store or other fields, go to https://flutter.dev/docs/deployment/android.
 ## React
 The WEB version of the project can be installed with the terminal at location TUESPairs/Web/tues_pairs:
 ### Linux
