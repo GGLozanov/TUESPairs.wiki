@@ -53,6 +53,11 @@ This is the main configuration file for the Flutter project. The most important 
 This is the main configuration file for the React project. It is used to store the metadata associated with the project as well as to store the list of dependency packages. The latest file, in its entirety, can be found at https://github.com/katapultman/TUESPairs/blob/master/Web/tues_pairs/package.json
 # Applicable Documentation
 The applicable documentation can be found at the GitHub repository's readme or at https://docs.google.com/document/d/17ipDlnhfJqiB2ryWsedkGZfGfbFX7cZgQfFVzhCtTiI/edit?usp=sharing
+# Commit Styling
+Our commits are styled with three distinct tags:
+* [(Major)Update] - used for meaningful additions to the codebase.
+* [Hotfix] - used for meaningful bugfixes to the codebase.
+* [Misc] - rarely used for when you aren't sure whether your commit falls into the aforementioned categories.
 # Useful Links
 * Tutorial on Flutter: https://www.youtube.com/watch?v=1ukSR1GRtMU
 * Tutorial on Flutter+Firebase: https://www.youtube.com/watch?v=sfA3NWDBPZ4
