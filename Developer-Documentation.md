@@ -1,13 +1,13 @@
 # Introduction
 Welcome to the TUESPairs Developer Documentation, the succinctly written summary for setting up your developer environment.
-# Platforms
+# Platforms Latest version
 1. **Flutter v1.12.13+hotfix.7** - Google framework for the development of Native mobile apps (the Mobile side of the project) using the Dart programming language
 2. **Android toolchain** - otherwise known as the **Android SDK**, this needs to be up to v29.0.2
 3. **ReactJS v16.13.0** - Facebook framework for the development of WEB applications with precedence for User Interface (the WEB side of the project) using JSX
 # Tools
 1. **OS (Operating System)** - any Linux distribution with support for the necessary tools is enough. Windows 10 is recommended for Windows users.
 2. **IDE** - **only** choices present are VS Code (v1.42.1) and Android Studio+IntelliJ (Android Studio - v3.5, IntelliJ - v2019.3). More configuration might be necessary for the former and that's why the latter is recommended. Go to https://flutter.dev/docs/get-started/editor for resources in setting up the IDE
-3. **npm (Node Packet Manager)** - utilised in setting up the ReactJS environment.
+3. **npm (Node Packet Manager)** - utilised in setting up the ReactJS environment. The latest version will do.
 # Version Control
 * The project utilises Git as a VCS (Version Control System). In order to contribute to the project, the latest version of Git needs to be present in the developer environment and configured for the given contributor. Go to https://kbroman.org/github_tutorial/pages/init.html for resources in setting up the VCS.
 * The project employs **Git Flow** as a branching strategy, wherein new branches created are dictated by whether the main contributors deem the current project facets as **features, hotfixes, or releases**. The **development** branch is used for general-purpose implementation and merging with **feature** branches. **The master branch only contains stable versions of the project and the latest releases**.
