@@ -10,7 +10,7 @@ Welcome to the TUESPairs Developer Documentation, the succinctly written summary
 3. **npm (Node Packet Manager)** - utilised in setting up the ReactJS environment.
 # Version Control
 * The project utilises Git as a VCS (Version Control System). In order to contribute to the project, the latest version of Git needs to be present in the developer environment and configured for the given contributor. Go to https://kbroman.org/github_tutorial/pages/init.html for resources in setting up the VCS.
-* The project employs **Git Flow** as a branching strategy, wherein new branches created are dictated by whether the main contributors deem the current project facets as **features, hotfixes, or development** ones. **The master branch only contains stable versions of the project and the latest releases**.
+* The project employs **Git Flow** as a branching strategy, wherein new branches created are dictated by whether the main contributors deem the current project facets as **feature, hotfixes, or releases**. The **development** branch is used for general-purpose implementation and merging with **feature** branches. **The master branch only contains stable versions of the project and the latest releases**.
 # Codebase Location
 The codebase for the project is located in a public GitHub repository at https://github.com/katapultman/TUESPairs.
 # Database
