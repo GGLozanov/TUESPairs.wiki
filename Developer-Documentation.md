@@ -1,6 +1,6 @@
 # Introduction
 Welcome to the TUESPairs Developer Documentation, the succinctly written summary for setting up your developer environment.
-# Platforms Latest version
+# Platforms
 1. **Flutter v1.12.13+hotfix.7** - Google framework for the development of Native mobile apps (the Mobile side of the project) using the Dart programming language
 2. **Android toolchain** - otherwise known as the **Android SDK**, this needs to be up to v29.0.2
 3. **ReactJS v16.13.0** - Facebook framework for the development of WEB applications with precedence for User Interface (the WEB side of the project) using JSX
@@ -20,7 +20,6 @@ The codebase for the project is located in a public GitHub repository at https:/
 * Database mobile configuration - in order to have access and manipulate the database, the developer **must configure his Flutter project for the TUESPairs database**. The pubspec.yaml file must be configured correctly. Go to https://medium.com/enappd/adding-firebase-to-your-flutter-app-281b8f391b47 for resources on setting up Firebase with Flutter. **The steps about creating a separate Firebase project should be IGNORED and only the synchronization with the TUESPairs database should be looked at**.
 * Database WEB configuration - in order to have access and manipulate the database, the develop **must configure his React project for the TUESPairs database**. The package.json file must be configured correctly. Go to https://blog.bitsrc.io/building-a-todo-app-in-react-with-firebase-and-redux-ba3ab53a671b?gi=4f235221a53f for more resources on setting up Firebase with React. **The steps about creating a separate Firebase project should be IGNORED and only the synchronization with the TUESPairs database should be looked at**.
 * Firebase project ID - tuespairs
-* WEB API key - AIzaSyCKbaA0epDZJnNLaehLEb5iuhwHAbXCe7Y
 * Package name - com.example.tues_pairs
 * **Google services configuration file** - **IMPORTANT**. The code below must be put in a JSON file named `google-services.json` and is **absolutely necessary** for setting up the developer environment. Said file must be put inside the **app-level directory** for the Flutter project. JSON can be found at https://pastebin.com/ZhetGPjM
 # Running the App
