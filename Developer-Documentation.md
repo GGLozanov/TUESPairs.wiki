@@ -1,7 +1,7 @@
 # Introduction
 Welcome to the TUESPairs Developer Documentation, the succinctly written summary for setting up your developer environment.
 # Platforms
-1. **Flutter v1.12.13+hotfix.7** - Google framework for the development of Native mobile apps (the Mobile side of the project) using the Dart programming language
+1. **Flutter v1.12.13+hotfix.9** - Google framework for the development of Native mobile apps (the Mobile side of the project) using the Dart programming language
 2. **Android toolchain** - otherwise known as the **Android SDK**, this needs to be up to v29.0.2
 3. **ReactJS v16.13.0** - Facebook framework for the development of WEB applications with precedence for User Interface (the WEB side of the project) using JSX
 # Tools
