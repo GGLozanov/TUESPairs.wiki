@@ -47,7 +47,7 @@ Below are described the currently available test cases for Mobile.
        * username
        * e-mail
    * Once all forms have been filled, press the `Log in` button.
-4. email: `example123456@gmail.com`; password: `example`.
+4. username: `example`; email: `example123456@gmail.com`; password: `example`.
 5. User should be successfully authenticated and taken to the Match page
 
 ## **TC03**
@@ -91,7 +91,7 @@ Below are described the currently available test cases for Mobile.
 5. Previously skipped user should have reappeared in the user list.
 
 ## **TC06**
-1. Phone and/or emulator with which to test the app. Stable Internet connection. Relatively populated user database. Logged in from the app with the test user if not already authenticated.
+1. Phone and/or emulator with which to test the app. Stable Internet connection. Logged in from the app with the test user if not already authenticated.
 2. Deletes the test account from authentication and Firestore.
 3.
     * Execute **[TC03](#TC03)** if not already done prior.
